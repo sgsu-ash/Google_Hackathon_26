@@ -1,0 +1,19 @@
+# Python
+venv/
+venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# System
+.DS_Store
+Thumbs.db
