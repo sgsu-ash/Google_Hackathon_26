@@ -6,7 +6,9 @@ Powered By GeeksforGeeks
 
 **Team Members**:
 - Ashna Azeem
-- Dipiksha Chaudhari
 - Deepansha Ingle
+- Dipiksha Chaudhari
 - Chhavi Yadav
 - Taskeen Khatoon
+
+**Theme** : Fintech
