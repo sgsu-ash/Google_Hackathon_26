@@ -70,16 +70,15 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://google-hackathon-26.onrender.com"
-    ],
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://google-hackathon-26.onrender.com",
+    "https://google-hackathon-26-1.onrender.com"
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-for middleware in app.user_middleware:
-    if middleware.cls == CORSMiddleware:
-        print("ACTUAL CORS ORIGINS:", middleware.kwargs.get("allow_origins"))
 
 def check_models():
     if not app.state.models_loaded:
