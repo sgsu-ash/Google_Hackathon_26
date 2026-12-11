@@ -80,6 +80,10 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+for middleware in app.user_middleware:
+    if middleware.cls == CORSMiddleware:
+        print("ACTUAL CORS ORIGINS:", middleware.kwargs.get("allow_origins"))
+
 def check_models():
     if not app.state.models_loaded:
         raise HTTPException(
